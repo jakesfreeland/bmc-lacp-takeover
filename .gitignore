@@ -1,0 +1,6 @@
+*.o
+/.cache/
+/compile_commands.json
+/lacp-neighbord
+/lacp-takeoverd
+/lacp-watchdogd
